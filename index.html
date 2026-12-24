@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Almacén de montaña</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f5f7;--card:#fff;--ink:#10202e;--mute:#5b6b78;--line:#dde3e8;--blue:#1f5f99;--orange:#ff6a13;--tipo:#b84300;--btn:#c94a00;--hi:#ffe08a;--red:#c0261b;--amb:#9a6200;--grn:#1f7a3a}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1620;--card:#16222e;--ink:#e8eef3;--mute:#9fb0bd;--line:#263646;--tipo:#ff8a45;--hi:#5a4a10;--red:#ff7b70;--amb:#ffc152;--grn:#6fd68d}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,.code{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}a{color:inherit}
+header{background:var(--blue);color:#fff;padding:22px 16px 26px}header .in{max-width:860px;margin:0 auto}
+header p{margin:4px 0 0;opacity:.9;font-size:15px}header h1{font-size:34px}
+#ficha{max-width:860px;margin:-14px auto 0;padding:0 16px}
+.card{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 4px 18px rgba(0,0,0,.12);border-top:6px solid var(--orange)}
+.code{font-size:52px;font-weight:700}.tipo{color:var(--tipo);font-weight:600;font-size:19px;margin:2px 0 14px}.esp{font-size:26px;margin:6px 0 0}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);margin:0}
+dt,dd{padding:9px 0;border-bottom:1px solid var(--line);margin:0}dt{color:var(--mute)}dd{font-weight:600}
+.r{color:var(--red)!important}.a{color:var(--amb)!important}.g{color:var(--grn)!important}
+.btn{display:block;margin-top:18px;padding:16px;border-radius:10px;background:var(--btn);color:#fff;text-align:center;font-weight:600;font-size:18px;text-decoration:none}.btn.b2{background:var(--blue);margin-top:10px}
+.aviso{color:var(--mute);margin:8px 0 0}
+#lista{max-width:860px;margin:26px auto 40px;padding:0 16px}#lista h2{font-size:28px;margin:0 0 10px}
+#q{width:100%;font:16px Barlow,sans-serif;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}#q:focus{outline:3px solid var(--orange);outline-offset:1px}
+.grupo{margin-top:18px}.grupo h3{font:600 15px Barlow,sans-serif;background:var(--blue);color:#fff;margin:0;padding:8px 12px;border-radius:8px 8px 0 0}
+.fila{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;background:var(--card);border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
+.fila b{font-family:"Barlow Condensed",sans-serif;font-size:19px}.fila span{color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fila.sel{background:var(--hi);outline:3px solid var(--orange);outline-offset:-3px}.fila.sel span{color:var(--ink)}
+.pie{color:var(--mute);font-size:13px;margin-top:18px}
+</style></head><body>
+<header><div class="in"><h1>Almacén de montaña</h1><p>Fichas del material</p></div></header>
+<section id="lista"><a class="btn" href="cuerdas.html">Cuerdas de escalada</a><a class="btn b2" href="cargo.html">Resto del cargo</a></section></body></html>
